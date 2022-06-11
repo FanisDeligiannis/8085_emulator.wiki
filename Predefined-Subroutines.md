@@ -1,8 +1,12 @@
 # Subroutines
 
+
 - [DCD](#DCD)
 - [STDM](#STDM)
 - [STDC](#STDC)
+- [CLEARDISPLAY](#CLEARDISPLAY)
+- [BEEP](#BEEP)
+- [BEEPFD](#BEEPFD)
 - [DELA](#DELA)
 - [DELB](#DELB)
 - [KIND](#KIND)
