@@ -124,6 +124,8 @@ START:
     
     LXI D,0900H
     CALL STDM
+ 
+    JMP START
 ```
 
 ## Directly from the keyboard.
