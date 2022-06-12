@@ -1,0 +1,105 @@
+# GUI
+
+You can resize, slide around and dock every single window inside the GUI. You can even take them out of the main window, or to a second screen.
+
+# Code Editor
+
+In the code editor you can write your code.
+
+## Options
+
+In the "View" menu, you have the options to change palette, or change the size of the font.
+
+There are currently some problems in the code editor.
+
+## Breakpoints
+
+In order to use breakpoints, simply press the number of the line you want to break at.
+
+![image](https://user-images.githubusercontent.com/17364711/173231797-d296af31-eda0-4015-bb40-1670a3a38ab5.png)
+
+
+# Controls Panel
+
+![image](https://user-images.githubusercontent.com/17364711/173231603-b39468c5-530e-4391-82ec-5450aed2faa8.png)
+
+## Assemble
+
+After writing your code, simply press the "Assemble" button.
+
+Errors will pop-up in the code, and you can see the code being constructed in the [Hex](#hex-editor) window. 
+
+## Run
+
+You can press "Run" in a few cases:
+
+- If the code is assempled and not running
+- If the code is paused by the user
+- If you are stepping though the code
+- If the code is halted by an HLT instruction *OR* a breakpoint.
+
+## Step
+
+You can use "Step" in a few cases:
+
+- If the code is assempled and not running
+- If the code is paused by the user
+- If the code is halted by an HLT instruction *OR* a breakpoint.
+
+While stepping through the code, the current line of execution will be highlighted in the [Code Editor](#code-editor)
+
+The OPCODE being executed and its bytes will also be highlighted in [Hex](#hex-editor) window
+
+*Note: If you call a pre-defined subroutine, such as KIND, DELA, DELB etc., while stepping through the code, it will execute the entirety of it*
+
+## INTR
+
+The INTR button will send an INTR signal to the program being run. 
+
+It can be done while running normally, being halted, paused or stepping.
+
+In order for your program to capture it, you need to have enabled interrupts (`EI`), and also have defined a label `INTR_ROUTINE` in your program.
+
+## Stop
+
+Stop simply stops the execution of the current program.
+
+After stopping, you can still see the last state of the CPU (LEDs, registers, [memory](#hex-editor) etc)
+
+## Pause
+
+Pressing this button will simply pause the CPU, no matter where it is currently executing code.
+
+The next line of code to be executed, can be seen in the [Code Editor](#code-editor) just like when stepping.
+
+In order to Unpause, you can press [Run](#run) to continue running normally, or [Step](#step) to continue by stepping through the code.
+
+
+# Register Panel
+
+![image](https://user-images.githubusercontent.com/17364711/173232044-6a491fc4-83bf-49bc-b82c-91aa43554ec4.png)
+
+The register panel is updated in real time.
+
+You can see all the registers and flags.
+
+# Peripherals
+
+All peripherals are very straight-forward, and have Info regarding how they work.
+
+# Hex Editor
+
+In the hex editor, you can see the entire memory of your program. Both code and data.
+
+![image](https://user-images.githubusercontent.com/17364711/173232373-dd0db858-3025-4bfe-9381-0722ce1411cd.png)
+
+It is updated in real time.
+
+By pressing an address, you can edit its value using your keyboard. Be careful doing that, especially when editing OPCODES.
+
+You can see an ASCII representation of the values.
+
+In the options, you can change
+- How many columns of data there will be. By default it's 16, but you can make it smaller/bigger
+- A data-preview for representing a certain memory range into any type (for example Unsigned Int).
+- More
