@@ -1,3 +1,9 @@
+# 8085 Emulator
+
+While writing code, I'm trying to stick as close as I can to the original 1977 paper regarding programming on the 8085 CPU.
+
+[This can be found here](https://www.tramm.li/i8080/Intel%208080-8085%20Assembly%20Language%20Programming%201977%20Intel.pdf)
+
 # Running the application
 
 You can download the latest [Release](https://github.com/FunIsDangerous/8085_emulator/releases) for your platform. 
