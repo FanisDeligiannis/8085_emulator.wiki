@@ -55,3 +55,24 @@
 - [Interrupts](https://github.com/FunIsDangerous/8085_emulator/wiki/Interrupts)
 
 - [MACROs](https://github.com/FunIsDangerous/8085_emulator/wiki/MACROs)
+
+
+# Specific Features
+
+- Following the standard of the original 8085 assembly, LXI can also be defined as: `LXI rp,LABEL`. 
+
+This is especially useful for defining tables/data that are not at a fixed location (for example when using ORG)
+
+Example:
+
+```asm
+LXI D,HELLO
+CALL STDC
+
+LOOP:
+    CALL DCD
+    JMP LOOP
+
+HELLO:
+    DB "HELLO"
+```
