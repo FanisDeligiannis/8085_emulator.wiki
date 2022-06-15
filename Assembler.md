@@ -2,7 +2,8 @@
 
 [Basic instruction set of 8085](https://www.tutorialspoint.com/microprocessor/microprocessor_8085_instruction_sets.htm)
 
-  
+Soon to be added:
+[Undocumented 8085 instructions](https://www.ee.iitb.ac.in/~sumantra/courses/up/undoc_8085.pdf), [More info](https://retrocomputing.stackexchange.com/questions/8040/which-undocumented-8085-instructions-is-steven-morse-referring-to-in-in-the-beg)
 
 # Features
 
