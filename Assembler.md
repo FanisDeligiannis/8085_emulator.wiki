@@ -2,8 +2,11 @@
 
 [Basic instruction set of 8085](https://www.tutorialspoint.com/microprocessor/microprocessor_8085_instruction_sets.htm)
 
-Soon to be added:
-[Undocumented 8085 instructions](https://www.ee.iitb.ac.in/~sumantra/courses/up/undoc_8085.pdf), [More info](https://retrocomputing.stackexchange.com/questions/8040/which-undocumented-8085-instructions-is-steven-morse-referring-to-in-in-the-beg)
+- **DSUB**. *HL = HL - BC*
+
+**DSUB** Is currently the only of the [Undocumented 8085 instructions](https://www.ee.iitb.ac.in/~sumantra/courses/up/undoc_8085.pdf) implemented. The rest of them don't seem too useful, but if there's a need for them I'll implement them.
+
+[More info on undocumented instructions](https://retrocomputing.stackexchange.com/questions/8040/which-undocumented-8085-instructions-is-steven-morse-referring-to-in-in-the-beg)
 
 # Features
 
