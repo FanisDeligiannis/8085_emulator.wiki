@@ -8,9 +8,13 @@ In the code editor you can write your code.
 
 ## Options
 
-In the "View" menu, you have the options to change palette, or change the size of the font.
+- **FPS**. FPS affects just that, FPS. Does not affect simulation. Only affects how many times Register Window, 7 segment display, memory editor etc. are updated.
 
-There are currently some problems in the code editor.
+- **CPU Clock**. The default CPU clock is 3.2mhz. This will affect the timing, so DELA/DELB and any other routines that rely on timing will change their behavior.
+
+- **CPU Accuracy**. The simulator divides the clock cycles in steps. *CPU Accuracy* is how many steps it's divided in. If it's too low, DELA/DELB may be very inaccurate. If it's too high, there are too many "Sleep" system calls, and the simulation may drastically slow down. The "sweet spot" depends on the system, as well as operating system. A value between 100-500 should work really well for all systems.
+
+- In the Code Editor "View" menu, you have the options to change palette, or change the size of the font. There are currently some problems in the code editor.
 
 ## Breakpoints
 
