@@ -8,7 +8,7 @@ In the code editor you can write your code.
 
 ## Options
 
-- **FPS**. FPS affects just that, FPS. Does not affect simulation. Only affects how many times Register Window, 7 segment display, memory editor etc. are updated.
+- **FPS**. FPS only affects the UI. Does not affect simulation. Only affects how many times Register Window, 7 segment display, memory editor etc. are updated.
 
 - **CPU Clock**. The default CPU clock is 3.2mhz. This will affect the timing, so DELA/DELB and any other routines that rely on timing will change their behavior.
 
