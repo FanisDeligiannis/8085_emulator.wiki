@@ -1,5 +1,3 @@
-COMING SOON.
-
 # Introduction
 
 According to the original 8085 assembly programming manual, there are assembly-time directives such as IF,ELSE,ENDIF.
