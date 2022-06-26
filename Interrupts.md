@@ -2,6 +2,8 @@
 
 Using `EI` and `SIM`, you can enable and unmask the interrupts you need in your program. [More info](https://www.tutorialspoint.com/sim-instruction-in-8085)
 
+Before an interrupt is fired, all interrupts are disabled. This means that during an interrupt, there can't be another one. You have to manually re-enable them using `EI`
+
 
 # RSTxx
 
