@@ -44,7 +44,7 @@ All addresses of peripherals, become port addresses.
 
 - [IF directive](https://github.com/FunIsDangerous/8085_emulator/wiki/IF-ELSE-ENDIF-directives)
 
-- Undocumented instructions: `DSUB` (HL = HL - BC)
+- Undocumented instructions: `DSUB` (HL = HL - BC) [More Info](https://github.com/FanisDeligiannis/8085_emulator/wiki/Assembler#instruction-set)
 
 # Syntax differences
 
