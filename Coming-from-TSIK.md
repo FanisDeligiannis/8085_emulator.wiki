@@ -1,4 +1,4 @@
-If you've used MICROLAB before, this page will explain how to convert your knowledge and programs.
+If you've used MICROLAB TSIK before, this page will explain how to convert your knowledge and programs.
 
 # GUI
 
@@ -44,7 +44,7 @@ All addresses of peripherals, become port addresses.
 
 - [IF directive](https://github.com/FunIsDangerous/8085_emulator/wiki/IF-ELSE-ENDIF-directives)
 
-- Undocumented instructions: `DSUB` (HL = HL - BC) [More Info](https://github.com/FanisDeligiannis/8085_emulator/wiki/Assembler#instruction-set)
+- Undocumented instructions: `DSUB` (HL = HL - BC). [More Info](https://github.com/FanisDeligiannis/8085_emulator/wiki/Assembler#instruction-set)
 
 # Syntax differences
 
