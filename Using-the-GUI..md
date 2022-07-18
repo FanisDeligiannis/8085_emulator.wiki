@@ -87,6 +87,8 @@ The register panel is updated in real time.
 
 You can see all the registers and flags.
 
+You can also see the same window in DEC, singed and unsigned.
+
 # Peripherals
 
 All peripherals are very straight-forward, and have Info regarding how they work.
