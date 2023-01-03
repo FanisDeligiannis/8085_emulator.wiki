@@ -81,13 +81,21 @@ In order to Unpause, you can press [Run](#run) to continue running normally, or 
 
 # Register Panel
 
-![image](https://user-images.githubusercontent.com/17364711/173232044-6a491fc4-83bf-49bc-b82c-91aa43554ec4.png)
+![image](https://user-images.githubusercontent.com/17364711/210367973-547b8134-fc57-45bc-afb3-0738907e7631.png)
 
 The register panel is updated in real time.
 
 You can see all the registers and flags.
 
-You can also see the same window in DEC, singed and unsigned.
+You can also see the same window in DEC, both singed and unsigned.
+
+# Registers Binary Panel
+
+![image](https://user-images.githubusercontent.com/17364711/210368083-985fc955-bbf8-400c-a3b3-b30dc1a580a2.png)
+
+Under Windows/Registers(Binary), you can open this window to view Registers in binary mode. Bear in mind, this is a very wide window. 
+
+Special thanks to FreeCap23 for that contribution.
 
 # Peripherals
 
