@@ -31,7 +31,7 @@ If the prebuilt version does not work for you, you can try [building](#build-fro
 ## Linux
 
 - Requirements for building
-    - `sudo apt update && sudo apt install g++ libxi-dev libgl-dev libxcusror-dev libxrandr-dev libxinerama-dev`
+    - `sudo apt update && sudo apt install g++ libxi-dev libgl-dev libxcursor-dev libxrandr-dev libxinerama-dev`
 - Requirements for running
     - `sudo apt install zenity`
 - Steps
