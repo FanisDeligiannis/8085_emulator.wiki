@@ -31,18 +31,18 @@ One new features is, you can have multiple cursors. By pressing CTRL, you can cl
 
 ## Shortcuts
 
-- *Undo*: CTRL+Z or ALT+Backspace
-- *Redo*: CTRL+Y or CTRL+SHIFT+Z
-- *Delete current line*: CTRL+K
-- *Add Indentation at beginning*: CTRL+[
-- *Remove Indentation from beginning*: CTRL+]
-- *Copy*: CTRL+C
-- *Paste*: CTRL+V
-- *Cut*: CTRL+X or SHIFT+Delete
-- *Select All*: CTRL+A
-- *Find and select next occurance*: CTRL+D
-- *Find and select all occurances*: CTRL+SHIFT+D
-- *Comment/Uncomment line(s)*: CTRL+/
+- **Undo**: CTRL+Z or ALT+Backspace
+- **Redo**: CTRL+Y or CTRL+SHIFT+Z
+- **Delete current line**: CTRL+K
+- **Add Indentation at beginning**: CTRL+[
+- **Remove Indentation from beginning**: CTRL+]
+- **Copy**: CTRL+C
+- **Paste**: CTRL+V
+- **Cut**: CTRL+X or SHIFT+Delete
+- **Select All**: CTRL+A
+- **Find and select next occurance**: CTRL+D
+- **Find and select all occurances**: CTRL+SHIFT+D
+- **Comment/Uncomment line(s)**: CTRL+/
 
 
 # Controls Panel
