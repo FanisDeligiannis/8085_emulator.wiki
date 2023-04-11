@@ -14,13 +14,35 @@ In the code editor you can write your code.
 
 - **CPU Accuracy**. The simulator divides the clock cycles in steps. *CPU Accuracy* is how many steps it's divided in. If it's too low, DELA/DELB may be very inaccurate. If it's too high, there are too many "Sleep" system calls, and the simulation may drastically slow down. The "sweet spot" depends on the system, as well as operating system. A value between 100-500 should work really well for all systems.
 
-- In the Code Editor "View" menu, you have the options to change palette, or change the size of the font. There are currently some problems in the code editor.
+- In the Code Editor "View" menu, you have the options to change palette, or change the size of the font. There is also an experimental feature, which colors labels when you use them.
 
 ## Breakpoints
 
 In order to use breakpoints, simply press the number of the line you want to break at.
 
 ![image](https://user-images.githubusercontent.com/17364711/173231797-d296af31-eda0-4015-bb40-1670a3a38ab5.png)
+
+
+## Update
+
+As of v0.2.0-alpha, Code Editor has been updated to a [forked](https://github.com/santaclose/ImGuiColorTextEdit) version of the repo, and *a lot* of bugs have been fixed. There are some new features, as well.
+
+One new features is, you can have multiple cursors. By pressing CTRL, you can click on multiple places in the codebase.
+
+## Shortcuts
+
+- *Undo*: CTRL+Z or ALT+Backspace
+- *Redo*: CTRL+Y or CTRL+SHIFT+Z
+- *Delete current line*: CTRL+K
+- *Add Indentation at beginning*: CTRL+[
+- *Remove Indentation from beginning*: CTRL+]
+- *Copy*: CTRL+C
+- *Paste*: CTRL+V
+- *Cut*: CTRL+X or SHIFT+Delete
+- *Select All*: CTRL+A
+- *Find and select next occurance*: CTRL+D
+- *Find and select all occurances*: CTRL+SHIFT+D
+- *Comment/Uncomment line(s)*: CTRL+/
 
 
 # Controls Panel
