@@ -38,7 +38,7 @@ One new features is, you can have multiple cursors. By pressing CTRL, you can cl
 - **Remove Indentation from beginning**: CTRL+]
 - **Copy**: CTRL+C
 - **Paste**: CTRL+V
-- **Cut**: CTRL+X or SHIFT+Delete
+- **Cut**: CTRL+X or SHIFT+Delete (cuts selection, or entire line if nothing is selected)
 - **Select All**: CTRL+A
 - **Find and select next occurance**: CTRL+D
 - **Find and select all occurances**: CTRL+SHIFT+D
