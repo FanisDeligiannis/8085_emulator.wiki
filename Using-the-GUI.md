@@ -42,6 +42,7 @@ One new features is, you can have multiple cursors. By pressing CTRL, you can cl
 - **Select All**: CTRL+A
 - **Find and select next occurance**: CTRL+D
 - **Find and select all occurances**: CTRL+SHIFT+D
+- **Add another cursor in text**: CTRL+Click with mouse
 - **Comment/Uncomment line(s)**: CTRL+/
 - **Find in file**: CTRL+F
 - **Find and replace**: CTRL+SHIFT+F. By pressing SHIFT+Replace button, you can **Replace All**
