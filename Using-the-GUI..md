@@ -43,7 +43,8 @@ One new features is, you can have multiple cursors. By pressing CTRL, you can cl
 - **Find and select next occurance**: CTRL+D
 - **Find and select all occurances**: CTRL+SHIFT+D
 - **Comment/Uncomment line(s)**: CTRL+/
-
+- **Find in file**: CTRL+F
+- **Find and replace**: CTRL+SHIFT+F
 
 # Controls Panel
 
