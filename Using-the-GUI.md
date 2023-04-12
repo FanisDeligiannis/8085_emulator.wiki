@@ -44,7 +44,7 @@ One new features is, you can have multiple cursors. By pressing CTRL, you can cl
 - **Find and select all occurances**: CTRL+SHIFT+D
 - **Comment/Uncomment line(s)**: CTRL+/
 - **Find in file**: CTRL+F
-- **Find and replace**: CTRL+SHIFT+F
+- **Find and replace**: CTRL+SHIFT+F. By pressing SHIFT+Replace button, you can **Replace All**
 
 # Controls Panel
 
